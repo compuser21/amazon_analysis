@@ -1,5 +1,7 @@
 # 🛒 Amazon Product Data Analysis
 
+**English** | [简体中文](README.zh.md)
+
 ![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
 ![Requests](https://img.shields.io/badge/Requests-HTTP%20Library-blue.svg)
 ![BeautifulSoup](https://img.shields.io/badge/BeautifulSoup-Web%20Scraping-green.svg)
