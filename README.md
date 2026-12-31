@@ -70,6 +70,7 @@ Each product entry contains the following information:
 ---
 
 ## 🔄 Project Workflow
+```
 Amazon Product Pages
 ↓
 Web Scraping
@@ -85,6 +86,7 @@ Exploratory Analysis
 Visualizations
 ↓
 Key Insights
+```
 
 ---
 
@@ -168,3 +170,9 @@ This project successfully demonstrates a complete workflow for web scraping, dat
 This project serves as a showcase of data science skills applied to a real-world e-commerce use case, capable of providing actionable intelligence for market entry or pricing strategy refinement.
 
 ---
+
+## Author
+- Li Zhao (compuser21)
+- Aspiring Data Analyst / ML Engineer
+- Focus: Data Analysis, Machine Learning, and Real-world Data Projects
+- [GitHub: @compuser21](https://github.com/compuser21)
